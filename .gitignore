@@ -1,0 +1,28 @@
+# ========================
+# Backend
+# ========================
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/lambda_function.zip
+
+# ========================
+# Frontend
+# ========================
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+# ========================
+# Build / Artifacts
+# ========================
+*.zip
+dist/
+build/
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
